@@ -1,19 +1,17 @@
 # Decompyle++ 
 ***A Python Byte-code Disassembler/Decompiler***
 
-Decompyle++ aims to translate compiled Python byte-code back into valid
-and human-readable Python source code. While other projects have achieved
-this with varied success, Decompyle++ is unique in that it seeks to
-support byte-code from any version of Python.
-
-Decompyle++ includes both a byte-code disassembler (pycdas) and a 
-decompiler (pycdc).
+Decompyle++ is the project name; this repository builds the `pycdas` byte-code
+disassembler and the `pycdc` decompiler. Decompyle++ aims to translate compiled
+Python byte-code back into valid and human-readable Python source code. While
+other projects have achieved this with varied success, Decompyle++ is unique in
+that it seeks to support byte-code from any version of Python.
 
 As the name implies, Decompyle++ is written in C++.
 If you wish to contribute, please fork us on github at 
 https://github.com/zrax/pycdc
 
-## Building Decompyle++
+## Building Decompyle++ (pycdc and pycdas)
 * Generate a project or makefile with [CMake](http://www.cmake.org) (See CMake's documentation for details)
   * The following options can be passed to CMake to control debug features:
 
